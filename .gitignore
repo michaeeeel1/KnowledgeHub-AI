@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+.idea/
+.vscode/
+.DS_Store
+
+venv/
+.venv/
+LEARNING_GUIDE.md
